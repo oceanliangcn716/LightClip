@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>enable</Nullable>
+    <AssemblyName>LightClip</AssemblyName>
+    <Version>1.0.1</Version>
+    <RootNamespace>LightClip.V2</RootNamespace>
+    <ApplicationIcon>..\..\assets\LightClip.ico</ApplicationIcon>
+    <ApplicationManifest>..\LightClip\app.manifest</ApplicationManifest>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <TieredCompilation>true</TieredCompilation>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="CoreClient.cs" />
+    <Compile Include="ConfigStore.cs" />
+    <Compile Include="ClipboardBridge.cs" />
+    <None Include="..\..\assets\LightClip.ico" Link="LightClip.ico" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\LightClip\app.manifest" Link="app.manifest" />
+  </ItemGroup>
+</Project>

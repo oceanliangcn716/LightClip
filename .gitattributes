@@ -1,0 +1,27 @@
+# Keep the 0.3.x preview, its local handoff notes and test fixtures out of LAN
+# release archives. They stay available in the repository and preview tags.
+/build-mac.sh export-ignore
+/mac/*.swift export-ignore
+/pairing export-ignore
+/tests export-ignore
+/tools/package_handoff.py export-ignore
+/tools/render_icon.swift export-ignore
+/tools/sanitize_windows_release.py export-ignore
+/windows/*.cs export-ignore
+/windows/*.csproj export-ignore
+/windows/*.ps1 export-ignore
+/windows/*.md export-ignore
+/windows/LightClip/*.cs export-ignore
+/windows/LightClip.Group export-ignore
+/windows/pairing export-ignore
+/windows/protocol export-ignore
+/windows/tests export-ignore
+/assets/LightClip-preview.png export-ignore
+/assets/LightClip.svg export-ignore
+/PAIRING_V2.md export-ignore
+/PROTOCOL.md export-ignore
+/RELEASE_NOTES.md export-ignore
+/STREAM_V2.md export-ignore
+/WINDOWS_IMPORT_REVIEW.md export-ignore
+/THIRD_PARTY_NOTICES.txt export-ignore
+/给PC上Codex的*提示词.md export-ignore
